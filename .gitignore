@@ -1,0 +1,25 @@
+# ── 대상 사이트 정보·인증 정보 (절대 커밋 금지) ──
+config.json
+boards.txt
+cookies.json
+*.cookies.json
+.env
+
+# ── 수집 결과 (게시물 원문·교직원 연락처·개인정보 의심 목록 포함) ──
+output/
+output_*/
+*.csv
+*.xlsx
+posts.json
+ai_*.txt
+
+# ── 내부 문서 ──
+*.docx
+*.hwp
+*.hwpx
+
+# ── Python ──
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+pandas
+openpyxl
+# trend.py classify-claude 명령을 쓸 때만 필요
+anthropic

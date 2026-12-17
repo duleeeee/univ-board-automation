@@ -1,0 +1,7 @@
+# 게시판 목록: "(번호). 게시판 이름 (URL)" 한 줄에 하나
+# 포털(SSO 로그인) 게시판은 config.json 의 portal_host 와 같은 호스트여야 cookies.json 세션으로 수집됨
+(1). 대학 일반 공지 (https://www.example.ac.kr/web/kor/-000)
+(2). 포털 - 일반 (https://portal.example.ac.kr/p/BOARD01)
+(3). 포털 - 학사 (https://portal.example.ac.kr/p/BOARD02)
+(4). 일반대학원 - 공지 (https://cms.example.ac.kr/web/grad/-00)
+(5). 부속기관 - 공지 (https://cms.example.ac.kr/web/center/-00)

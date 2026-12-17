@@ -1,0 +1,10 @@
+{
+  "site_name": "OO대학교",
+  "portal_host": "portal.example.ac.kr",
+  "css_prefix": "univ",
+  "email_domain": "example.ac.kr",
+  "footer_phones": ["000-0000-0000"],
+  "campus_phone_prefixes": ["000-0000"],
+  "campuses": ["A캠퍼스", "B캠퍼스"],
+  "extra_stopwords": ["OO대학교", "OO대"]
+}
